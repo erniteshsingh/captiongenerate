@@ -1,6 +1,5 @@
 const express = require("express");
-const router = express.Router();
-
+const router = express.Router()
 const {
   registerController,
   loginController,
@@ -17,6 +16,9 @@ router.post("/login", loginController);
 // Logout
 router.post("/logout", logoutController);
 
+//profile
 router.get("/profile", profileController);
+
+
 
 module.exports = router;
